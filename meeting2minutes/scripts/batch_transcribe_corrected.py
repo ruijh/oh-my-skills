@@ -90,7 +90,7 @@ def list_wav_files(input_path: Path, pattern: str) -> list[Path]:
 
 def load_wav_as_float32(wav_path: Path) -> np.ndarray:
     """使用 wave + numpy 读取 wav，避免 Whisper 内部反复调用 ffmpeg subprocess 在 Windows 上失败"""
-    with wave.open(str(wav_path), "rb") as wf:
+    with wave.open(wav_path, "rb") as wf:
         n_channels = wf.getnchannels()
         sample_width = wf.getsampwidth()
         sample_rate = wf.getframerate()
@@ -139,7 +139,7 @@ def save_outputs(result: dict, wav_path: Path, audio_duration: float, output_dir
         f"部分英文专有名词、技术术语可能存在识别误差，引用时请以视频原声为准。\n\n"
     )
     full_text = result.get("text", "").strip()
-    with open(txt_path, "w", encoding="utf-8") as f:
+    with txt_path.open("w", encoding="utf-8") as f:
         f.write(header + full_text)
     print(f"[{datetime.now().strftime('%Y-%m-%d %H:%M:%S')}] 保存转录文本: {txt_path}")
 
@@ -166,18 +166,18 @@ def save_outputs(result: dict, wav_path: Path, audio_duration: float, output_dir
         ],
         "full_text": full_text,
     }
-    with open(json_path, "w", encoding="utf-8") as f:
+    with json_path.open("w", encoding="utf-8") as f:
         json.dump(structured, f, ensure_ascii=False, indent=2)
     print(f"[{datetime.now().strftime('%Y-%m-%d %H:%M:%S')}] 保存 JSON 转录结果: {json_path}")
 
 def get_audio_duration(wav_path: Path) -> float:
     """用 wave 模块读取 wav 时长"""
-    with wave.open(str(wav_path), "rb") as wf:
+    with wave.open(wav_path, "rb") as wf:
         return wf.getnframes() / wf.getframerate()
 
 def log_message(msg: str, log_path: Path):
     print(msg)
-    with open(log_path, "a", encoding="utf-8") as f:
+    with log_path.open("a", encoding="utf-8") as f:
         f.write(msg + "\n")
 
 def main():
