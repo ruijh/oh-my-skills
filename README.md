@@ -7,6 +7,7 @@
 | 技能 | 说明 |
 |------|------|
 | [meeting2minutes](./meeting2minutes/) | 会议音视频转录与纪要生成（MP4/WAV/MP3 → 转录文本 → 结构化纪要） |
+| [tencent-meeting-recording](./tencent-meeting-recording/) | 腾讯会议录播链接逐页高清截图 → 感知哈希去重 → 图片型 PPTX（含逐字稿备注、断点续跑、lock 稳定性方案） |
 
 ## 使用方式
 
