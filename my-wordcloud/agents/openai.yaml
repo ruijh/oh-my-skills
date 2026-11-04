@@ -1,0 +1,4 @@
+interface:
+  display_name: "my-wordcloud"
+  short_description: "按参考图生成圆润紧凑的中文词云，支持权重、配色和高清透明导出"
+  default_prompt: "使用 $my-wordcloud 把这些关键词做成圆润紧凑、横竖交错的彩色词云，并导出 PNG、SVG 和预览页。"

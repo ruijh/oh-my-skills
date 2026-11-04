@@ -526,7 +526,7 @@ def build_parser():
     p.add_argument('--vertical-mode', choices=['stacked', 'rotated'])
     p.add_argument('--source-url', help='统计正文的来源网址，仅记录，不自动抓取')
     p.add_argument('--scope', help='统计正文的范围及排除项说明')
-    p.add_argument('--title', default='没棱没角词云')
+    p.add_argument('--title', default='my-wordcloud')
     p.add_argument('--weight-label')
     p.add_argument('--width', type=int)
     p.add_argument('--height', type=int)
