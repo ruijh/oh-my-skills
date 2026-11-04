@@ -8,12 +8,15 @@
 |------|------|
 | [meeting2minutes](./meeting2minutes/) | 会议音视频转录与纪要生成（MP4/WAV/MP3 → 转录文本 → 结构化纪要） |
 | [tencent-meeting-recording](./tencent-meeting-recording/) | 腾讯会议录播链接逐页高清截图 → 感知哈希去重 → 图片型 PPTX（含逐字稿备注、断点续跑、lock 稳定性方案） |
+| [rounded-wordcloud](./rounded-wordcloud/SKILL.md) | 中文及中英混排词云：正文全部提及计数、核心词保留、包含关系检查、多字体与逐字竖排，导出高清／透明 PNG、矢量 SVG 和离线预览页 |
 
 ## 使用方式
 
 1. 克隆本仓库或下载对应技能目录。
 2. 将技能目录放入 WorkBuddy 的 `~/.workbuddy/skills/` 下。
 3. 重启 WorkBuddy 或新建会话，技能即可被识别和调用。
+
+Codex 用户可将技能目录放入 `~/.codex/skills/`。词云技能的依赖与命令示例见 [rounded-wordcloud/SKILL.md](./rounded-wordcloud/SKILL.md)，详细参数见[使用指南](./rounded-wordcloud/references/usage.md)。
 
 ## 技能目录结构约定
 
