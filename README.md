@@ -1,6 +1,6 @@
 # oh-my-skills
 
-> WorkBuddy 技能集合 —— 沉淀可复用的工作流为技能，跨项目共享。
+> 日常技能集合 —— 沉淀可复用的工作流为技能，跨项目共享。
 
 ## 包含的技能
 
@@ -14,7 +14,7 @@
 ## 使用方式
 
 1. 克隆本仓库或下载对应技能目录。
-2. 将技能目录放入 WorkBuddy 的 `~/.workbuddy/skills/` 下。
+2. 将技能目录放入 WorkBuddy 的 `~/.workbuddy/skills/` 下。（以WorkBuddy为例）
 3. 重启 WorkBuddy 或新建会话，技能即可被识别和调用。
 
 Codex 用户可将技能目录放入 `~/.codex/skills/`。词云技能的依赖与命令示例见 [my-wordcloud/SKILL.md](./my-wordcloud/SKILL.md)，详细参数见[使用指南](./my-wordcloud/references/usage.md)。
